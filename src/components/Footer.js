@@ -14,26 +14,26 @@ export default function Footer() {
   return (
     <footer>
       <div className="footer-logo">
-          <img src={logo} alt="Shiba Logo" />
+        <img src={logo} alt="Shiba Logo" />
       </div>
 
       <div className="footer-copy">
-  © {new Date().getFullYear()} Shiba Bhatta · Crafted with ❤️ in Kathmandu, Nepal
-
-  <ReactCountryFlag
-    countryCode="NP"
-    svg
-    style={{
-      width: "1.5em",
-      height: "1.5em",
-      marginLeft: "8px",
-    }}
-  />
-</div>
+        © {new Date().getFullYear()} Shiba Bhatta · Crafted with ❤️ in
+        Kathmandu, Nepal
+        <ReactCountryFlag
+          countryCode="NP"
+          svg
+          style={{
+            width: "1.5em",
+            height: "1.5em",
+            marginLeft: "8px",
+          }}
+        />
+      </div>
 
       <div className="footer-links">
         <a
-          href="https://github.com/Shiba2063"
+          href="https://github.com/shibabhatta"
           target="_blank"
           rel="noreferrer"
           title="GitHub"
@@ -67,7 +67,7 @@ export default function Footer() {
         >
           <FaInstagram />
         </a>
-          <a
+        <a
           href="https://youtube.com/@Shibabhatta-2063"
           target="_blank"
           rel="noreferrer"
@@ -75,7 +75,7 @@ export default function Footer() {
         >
           <FaYoutube />
         </a>
-          <a
+        <a
           href="https://twitter.com/ShibaBhatta123"
           target="_blank"
           rel="noreferrer"

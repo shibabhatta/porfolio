@@ -39,7 +39,7 @@ Outside of development, Shiba enjoys cricket, football, volleyball, basketball, 
 - **Email:** [shiba.241520@ncit.edu.np](mailto:shiba.241520@ncit.edu.np)
 - **Location:** Kathmandu, Nepal
 - [LinkedIn](https://www.linkedin.com/in/shiba-bhatta-43823b38b)
-- [GitHub](https://github.com/Shiba2063)
+- [GitHub](https://github.com/shibabhatta)
 - [Facebook](https://facebook.com/shiba.bhatta.2025)
 
 ## About This Website

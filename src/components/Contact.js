@@ -219,7 +219,7 @@ export default function Contact() {
               className="form-input"
               type="text"
               name="name"
-              placeholder="John Doe"
+              placeholder="Ram Gurung"
               value={formData.name}
               onChange={handleChange}
               required
@@ -237,7 +237,7 @@ export default function Contact() {
               className="form-input"
               type="email"
               name="email"
-              placeholder="john@example.com"
+              placeholder="ram@example.com"
               value={formData.email}
               onChange={handleChange}
               required
