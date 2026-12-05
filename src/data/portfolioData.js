@@ -31,7 +31,7 @@ export const PROJECTS = [
     desc: "A modern, responsive portfolio website built with React.js featuring dark/light mode, animations, and an AI chatbot.",
     tags: ["React.js", "CSS", "Framer Motion"],
     color: "linear-gradient(135deg,#0d1520,#162035)",
-    live: "https://shibaportfolio.vercel.app/",
+    live: "https://www.shibabhatta.com.np/",
     github: "https://github.com/shibabhatta/text-analyzer-app-byshiba.git",
   },
   {
